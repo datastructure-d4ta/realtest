@@ -3,7 +3,7 @@ setInterval(()=>{
   let h1=animate[0];
   let p=animate[1];
   let dots = 0;
-  if (!dots > 3){
+  if (dots <= 3){
     h1.textContent+=". ";
     p.textContent+=". ";
     dots++
